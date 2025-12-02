@@ -1,7 +1,7 @@
 {
-  "name": "playwright",
-  "version": "1.58.0-next",
-  "description": "A high-level API to automate web browsers (Fork with --config-json support for Kubernetes)",
+  "name": "@amamf/playwright",
+  "version": "1.58.0-fork.1",
+  "description": "A high-level API to automate web browsers (Fork with --config-json support)",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/amamf/playwright.git"
@@ -73,7 +73,7 @@
   ],
   "license": "Apache-2.0",
   "dependencies": {
-    "playwright-core": "1.58.0-next"
+    "playwright-core": "npm:@amamf/playwright-core@1.58.0-fork.1"
   },
   "optionalDependencies": {
     "fsevents": "2.3.2"

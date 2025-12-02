@@ -1,9 +1,12 @@
 {
-  "name": "playwright-core",
-  "version": "1.58.0-next",
-  "description": "A high-level API to automate web browsers",
+  "name": "@amamf/playwright-core",
+  "version": "1.58.0-fork.1",
+  "description": "A high-level API to automate web browsers (Fork with --config-json support)",
   "repository": {
     "type": "git",
+    "url": "git+https://github.com/amamf/playwright.git"
+  },
+  "upstream": {
     "url": "git+https://github.com/microsoft/playwright.git"
   },
   "homepage": "https://playwright.dev",
@@ -11,8 +14,14 @@
     "node": ">=18"
   },
   "author": {
-    "name": "Microsoft Corporation"
+    "name": "amamf"
   },
+  "contributors": [
+    {
+      "name": "Microsoft Corporation",
+      "url": "https://github.com/microsoft/playwright"
+    }
+  ],
   "license": "Apache-2.0",
   "exports": {
     ".": {
